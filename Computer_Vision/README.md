@@ -82,9 +82,9 @@ python evaluate.py  # Run evaluation script
 - Deploy as a **real-time eye disease detection API**.
 
 ## Contributors
+- **Milad Torabi**
 - **Arman Feili**
 - **Andrea Melissa Almeida Ortega**
-- **Milad Torabi**
 
 ## License
 This project is licensed under the **MIT License**.
