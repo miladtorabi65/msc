@@ -1,4 +1,4 @@
-# MSc in Data Science — Coursework
+# MSc in Data Science: Coursework
 
 This repository collects coursework projects and homework completed during my Master's in Data Science at Sapienza University of Rome.
 
